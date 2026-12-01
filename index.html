@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/tablet.css">
     <link rel="stylesheet" href="css/charsheet-v2.css">
+    <link rel="stylesheet" href="css/japan-trip.css">
 </head>
 <body>
 
@@ -54,6 +55,10 @@
             <div class="settings-section-title">Personagem</div>
             <button class="settings-btn" id="charsheet-btn" title="Ficha de Personagem">&#9876; Ficha D&D 5e</button>
             <button class="settings-btn" id="charsheet2-btn" title="Ficha de Personagem (nova versão)">&#9876; Ficha D&D v2</button>
+        </div>
+        <div class="settings-section">
+            <div class="settings-section-title">Projetos</div>
+            <button class="settings-btn" id="japan-trip-btn" title="Planejamento da viagem ao Japão">&#127471;&#127477; Viagem Japão 2027</button>
         </div>
         <div class="settings-section">
             <div class="settings-section-title">Modo Mestre</div>
@@ -244,6 +249,12 @@
                 <line x1="6" y1="21" x2="18" y2="21"/>
             </svg>
             <span>Ficha v2</span>
+        </button>
+        <button class="tablet-nav-btn" id="tablet-nav-japan" aria-label="Viagem Japão 2027">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 6h18"/><path d="M5 10h14"/><path d="M7 6v15"/><path d="M17 6v15"/><path d="M2 4c3 1.5 17 1.5 20 0"/>
+            </svg>
+            <span>Japão</span>
         </button>
         <button class="tablet-nav-btn tablet-nav-master" id="tablet-nav-master" aria-label="Revela&#231;&#245;es">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -455,6 +466,8 @@
     <script src="js/charsheet-v2.js"></script>
     <script src="js/quests.js"></script>
     <script src="js/reveals.js"></script>
+    <script src="js/japan-trip-seed.js"></script>
+    <script src="js/japan-trip.js"></script>
 
     <!-- Hellvault Mode Overlay -->
     <div id="hellvault-overlay"></div>
